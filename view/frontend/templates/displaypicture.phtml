@@ -1,0 +1,9 @@
+<?php
+$avatarImage = $block->getAvatarImage();
+if (!empty($avatarImage)) {?>
+<div class="user-profile">
+    <div class="user-picture">           
+        <img src="<?= $block->getUrl('customeravatar/index/render'); ?>" width="150px" height="150px" alt="<?= $avatarImage ?>" />
+    </div>
+</div>
+<?php } ?>

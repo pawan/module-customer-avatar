@@ -1,0 +1,15 @@
+<form class="form-display" id="uploadpicture" action="<?= $block->getAjaxUrl() ?>" method="post" enctype="multipart/form-data" data-hasrequired="<?= /* @escapeNotVerified */ __('* Required Fields') ?>">
+    <input type="hidden" name="form_key" value="<?= $block->getFormKey(); ?>" />
+    <fieldset class="fieldset create account" data-hasrequired="<?= /* @escapeNotVerified */ __('* Required Fields') ?>">
+    <legend class="legend"><span><?= /* @escapeNotVerified */ __('Upload Avatar') ?></span></legend><br>
+
+        <div class="field user_picture required">
+            <label for="user_picture" class="label"><span><?= /* @escapeNotVerified */ __('My Avatar') ?></span></label>
+            <div class="control">
+                <input type="file" name="user_picture" id="user_picture" title="<?= /* @escapeNotVerified */ __('My Avatar') ?>" class="input-text" autocomplete="off">
+                <button type="submit" id="sbt-ajx"class="action save primary ajx-sbt" data-action="save-avatar" title="Save Avatar"><span>Save Avatar</span>
+                </button>
+            </div>
+        </div>
+    </fieldset>
+</form>
